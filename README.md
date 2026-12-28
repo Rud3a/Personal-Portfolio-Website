@@ -14,5 +14,5 @@ Personal academic and professional portfolio for **Rudra Savaliya**, a Computer 
 ├── index.html
 ├── styles.css
 ├── app.js
-├── 1000007656.jpg
+├── 1000007656.webp
 └── README.md
